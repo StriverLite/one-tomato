@@ -1,0 +1,16 @@
+[Desktop Entry]
+Type=Application
+Name=One Tomato
+Name[zh_CN]=一只番茄
+GenericName=Pomodoro Timer
+GenericName[zh_CN]=番茄钟
+Comment=Work / break timer that keeps running in the system tray
+Comment[zh_CN]=工作 / 休息自动循环的番茄钟，关闭窗口后常驻托盘
+Exec=/opt/apps/com.striverlite.onetomato/files/one-tomato
+Icon=com.striverlite.onetomato
+Terminal=false
+Categories=Utility;Qt;
+Keywords=pomodoro;timer;focus;break;
+Keywords[zh_CN]=番茄钟;计时;专注;休息;
+StartupNotify=true
+X-Deepin-AppID=com.striverlite.onetomato

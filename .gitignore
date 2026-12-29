@@ -1,0 +1,18 @@
+# 构建中间产物目录
+build/
+staging/
+
+# 构建日志与 deb 产物，可由构建过程重新生成
+logs/
+dist/
+
+# 编译器与构建工具生成的中间文件
+*.qm
+*.o
+moc_*.cpp
+ui_*.h
+qrc_*.cpp
+.qmake.stash
+Makefile
+*.pro.user
+*.autosave

@@ -1,12 +1,12 @@
 {
-    "appid": "top.yzzi.tomato",
-    "name": "one tomato",
-    "version": "1.0.0",
-    "arch": ["amd64", "arm64", "mips64"],
+    "appid": "com.striverlite.onetomato",
+    "name": "one-tomato",
+    "version": "1.1.0",
+    "arch": ["amd64", "arm64"],
     "permissions": {
         "autostart": false,
-        "notification": false,
-        "trayicon": false,
+        "notification": true,
+        "trayicon": true,
         "clipboard": false,
         "account": false,
         "bluetooth": false,

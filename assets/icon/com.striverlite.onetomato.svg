@@ -13,7 +13,7 @@
    viewBox="0 0 512 512"
    version="1.1"
    id="svg88"
-   sodipodi:docname="deepin-defender.svg"
+   sodipodi:docname="com.striverlite.onetomato.svg"
    inkscape:version="1.0 (4035a4fb49, 2020-05-01)">
   <metadata
      id="metadata92">
@@ -382,6 +382,7 @@
        y2="1004.5101"
        gradientUnits="userSpaceOnUse" />
   </defs>
+<g id="deepin-grid-fit" transform="translate(256.0,256.0) scale(0.983051) translate(-256.0,-256.0)">
   <rect
      style="fill:url(#deepin-defender512-b);fill-rule:evenodd;stroke:url(#deepin-defender512-c);filter:url(#deepin-defender512-a);fill-opacity:1"
      id="rect62"
@@ -442,4 +443,5 @@
      x="19.5"
      height="473"
      width="473" />
+</g>
 </svg>

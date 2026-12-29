@@ -11,7 +11,7 @@ void countDown::refresh()
     if(ms)
     {
         ms--;
-        if(!ms) emit ended();//计时结束,触发结束信号,写在这里是为了让声音和画面同步
+        if(!ms) emit ended(); // 计时结束：在此触发，使提示音与界面刷新同步
     }
     else
     {
@@ -20,7 +20,7 @@ void countDown::refresh()
     emit refreshed();
 }
 
-void countDown::setTime(int t)//弃坑,写不来
+void countDown::setTime(int t) // 实现未完成，暂未使用
 {
     mem=ms=t;
     emit setted();
